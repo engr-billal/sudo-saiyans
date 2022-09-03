@@ -4,6 +4,10 @@ import Layout from './components/Layout'
 import HomePage from './pages/HomePage'
 import InfoPage from './pages/InfoPage'
 import MoodsPage from './pages/MoodsPage'
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 function App() {
 	return (
@@ -21,4 +25,4 @@ function App() {
 	)
 }
 
-export default App
+export default App;
